@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="24" passed="24" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-25T19:44:18 IST" name="CrossBrowserSuite" finished-at="2025-08-25T19:45:42 IST" duration-ms="83776">
+    <groups>
+    </groups>
+    <test started-at="2025-08-25T19:44:18 IST" name="ChromeTest" finished-at="2025-08-25T19:45:30 IST" duration-ms="72387">
+      <class name="healthcityhospitalproject.PatientPortalTest">
+        <test-method is-config="true" signature="setUpBrowser(java.lang.String)[pri:0, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:44:18 IST" name="setUpBrowser" finished-at="2025-08-25T19:44:29 IST" duration-ms="10793" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpBrowser -->
+        <test-method signature="registerWithANewPatient()[pri:1, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:44:29 IST" name="registerWithANewPatient" finished-at="2025-08-25T19:44:37 IST" duration-ms="8238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerWithANewPatient -->
+        <test-method signature="patientLoginWithValidUsernameAndPassword()[pri:2, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:44:37 IST" name="patientLoginWithValidUsernameAndPassword" finished-at="2025-08-25T19:44:41 IST" duration-ms="3787" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- patientLoginWithValidUsernameAndPassword -->
+        <test-method signature="makeAnAppointmentWithDoctor()[pri:3, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:44:41 IST" name="makeAnAppointmentWithDoctor" finished-at="2025-08-25T19:44:57 IST" duration-ms="15625" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- makeAnAppointmentWithDoctor -->
+        <test-method signature="clickOnHomeLink()[pri:4, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:44:57 IST" name="clickOnHomeLink" finished-at="2025-08-25T19:44:59 IST" duration-ms="2284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickOnHomeLink -->
+        <test-method signature="aboutUs()[pri:5, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:44:59 IST" name="aboutUs" finished-at="2025-08-25T19:45:02 IST" duration-ms="3077" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aboutUs -->
+        <test-method signature="listOfDoctors()[pri:6, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:45:02 IST" name="listOfDoctors" finished-at="2025-08-25T19:45:04 IST" duration-ms="2571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- listOfDoctors -->
+        <test-method signature="contactUs()[pri:7, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:45:04 IST" name="contactUs" finished-at="2025-08-25T19:45:07 IST" duration-ms="2624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactUs -->
+        <test-method signature="careerSearch()[pri:8, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:45:07 IST" name="careerSearch" finished-at="2025-08-25T19:45:12 IST" duration-ms="5255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- careerSearch -->
+        <test-method signature="takeScreenshotOfDoctorsAppointment()[pri:9, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:45:12 IST" name="takeScreenshotOfDoctorsAppointment" finished-at="2025-08-25T19:45:16 IST" duration-ms="3933" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOfDoctorsAppointment -->
+        <test-method signature="logout()[pri:10, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:45:16 IST" name="logout" finished-at="2025-08-25T19:45:21 IST" duration-ms="4333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method signature="patientLoginWithInvalidCredentials()[pri:11, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:45:21 IST" name="patientLoginWithInvalidCredentials" finished-at="2025-08-25T19:45:27 IST" duration-ms="6036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- patientLoginWithInvalidCredentials -->
+        <test-method signature="handleForgotPassword()[pri:12, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:45:27 IST" name="handleForgotPassword" finished-at="2025-08-25T19:45:29 IST" duration-ms="2723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleForgotPassword -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:healthcityhospitalproject.PatientPortalTest@3270d194]" started-at="2025-08-25T19:45:29 IST" name="quitBrowser" finished-at="2025-08-25T19:45:30 IST" duration-ms="910" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- healthcityhospitalproject.PatientPortalTest -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2025-08-25T19:44:18 IST" name="FireFoxTest" finished-at="2025-08-25T19:45:42 IST" duration-ms="83776">
+      <class name="healthcityhospitalproject.PatientPortalTest">
+        <test-method is-config="true" signature="setUpBrowser(java.lang.String)[pri:0, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:44:18 IST" name="setUpBrowser" finished-at="2025-08-25T19:44:44 IST" duration-ms="26434" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpBrowser -->
+        <test-method signature="registerWithANewPatient()[pri:1, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:44:44 IST" name="registerWithANewPatient" finished-at="2025-08-25T19:44:53 IST" duration-ms="8458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerWithANewPatient -->
+        <test-method signature="patientLoginWithValidUsernameAndPassword()[pri:2, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:44:53 IST" name="patientLoginWithValidUsernameAndPassword" finished-at="2025-08-25T19:44:55 IST" duration-ms="2275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- patientLoginWithValidUsernameAndPassword -->
+        <test-method signature="makeAnAppointmentWithDoctor()[pri:3, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:44:55 IST" name="makeAnAppointmentWithDoctor" finished-at="2025-08-25T19:45:09 IST" duration-ms="13955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- makeAnAppointmentWithDoctor -->
+        <test-method signature="clickOnHomeLink()[pri:4, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:09 IST" name="clickOnHomeLink" finished-at="2025-08-25T19:45:11 IST" duration-ms="1710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickOnHomeLink -->
+        <test-method signature="aboutUs()[pri:5, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:11 IST" name="aboutUs" finished-at="2025-08-25T19:45:13 IST" duration-ms="2256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aboutUs -->
+        <test-method signature="listOfDoctors()[pri:6, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:13 IST" name="listOfDoctors" finished-at="2025-08-25T19:45:15 IST" duration-ms="2260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- listOfDoctors -->
+        <test-method signature="contactUs()[pri:7, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:15 IST" name="contactUs" finished-at="2025-08-25T19:45:18 IST" duration-ms="2106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactUs -->
+        <test-method signature="careerSearch()[pri:8, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:18 IST" name="careerSearch" finished-at="2025-08-25T19:45:23 IST" duration-ms="5842" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- careerSearch -->
+        <test-method signature="takeScreenshotOfDoctorsAppointment()[pri:9, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:23 IST" name="takeScreenshotOfDoctorsAppointment" finished-at="2025-08-25T19:45:27 IST" duration-ms="4092" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshotOfDoctorsAppointment -->
+        <test-method signature="logout()[pri:10, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:27 IST" name="logout" finished-at="2025-08-25T19:45:31 IST" duration-ms="3337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method signature="patientLoginWithInvalidCredentials()[pri:11, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:31 IST" name="patientLoginWithInvalidCredentials" finished-at="2025-08-25T19:45:36 IST" duration-ms="5391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- patientLoginWithInvalidCredentials -->
+        <test-method signature="handleForgotPassword()[pri:12, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:36 IST" name="handleForgotPassword" finished-at="2025-08-25T19:45:39 IST" duration-ms="3117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleForgotPassword -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:healthcityhospitalproject.PatientPortalTest@1165b38]" started-at="2025-08-25T19:45:39 IST" name="quitBrowser" finished-at="2025-08-25T19:45:42 IST" duration-ms="2387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- healthcityhospitalproject.PatientPortalTest -->
+    </test> <!-- FireFoxTest -->
+  </suite> <!-- CrossBrowserSuite -->
+</testng-results>

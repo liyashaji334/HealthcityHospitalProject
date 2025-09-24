@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [CrossBrowserSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="ChromeTest(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="healthcityhospitalproject.PatientPortalTest">
+        <methods>
+          <include name="quitBrowser"/>
+          <include name="setUpBrowser"/>
+          <include name="makeAnAppointmentWithDoctor"/>
+        </methods>
+      </class> <!-- healthcityhospitalproject.PatientPortalTest -->
+    </classes>
+  </test> <!-- ChromeTest(failed) -->
+  <test thread-count="2" parallel="tests" name="FireFoxTest(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="healthcityhospitalproject.PatientPortalTest">
+        <methods>
+          <include name="quitBrowser"/>
+          <include name="makeAnAppointmentWithDoctor"/>
+          <include name="setUpBrowser"/>
+        </methods>
+      </class> <!-- healthcityhospitalproject.PatientPortalTest -->
+    </classes>
+  </test> <!-- FireFoxTest(failed) -->
+</suite> <!-- Failed suite [CrossBrowserSuite] -->
